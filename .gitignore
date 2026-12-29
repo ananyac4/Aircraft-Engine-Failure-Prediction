@@ -1,0 +1,52 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Generated training sequences
+*.npy
+*.npz
+
+# Project cleanup files
+project_structure.txt
+
+# Intermediate training and validation datasets
+data/processed/train_*.csv
+data/processed/val_*.csv
+
+# Generated preprocessing outputs
+data/processed/condition_normalized/
+data/processed/operating_conditions/
+data/processed/improved_sequences/
+data/processed/sequences/
+
+# Generated normalized test datasets
+data/processed/improved_test_results/normalized_test_*.csv
